@@ -6,3 +6,21 @@ venv/
 /static/uploads/
 migrations/
 /instance/site.db
+.aider*
+
+# --- secrets / local state (audit 2026-12-01) ---
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*.py[cod]
+.venv/
+*.log
+*.local.toml
+warm-start.md
+create
+*.pt
